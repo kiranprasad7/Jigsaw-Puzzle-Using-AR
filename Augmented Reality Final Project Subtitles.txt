@@ -1,0 +1,32 @@
+﻿Hi everyone, our group name is MedioCreds and our final project title is Jigsaw puzzle game
+using AR.
+Right now you can see six virtual puzzle pieces placed randomly above the image target.
+Now we try to arrange all these puzzle pieces together to form a complete image.
+And on the top left corner you can see the eye button.
+Once we click on this eye button, the user is provided with the instructions on how
+to play the game.
+Now let's play our play the game by selecting any one of the puzzle pieces randomly.
+And we can drag and drop on above the image target and we have successfully placed the
+first image, first puzzle piece and we have dragged the second puzzle piece and placed
+it besides the first puzzle piece.
+If user faces any difficulty to solve the puzzle, then he can take the help of the second
+image target.
+Once user points its camera, a hint button is appeared.
+Once user click on the button, a complete solved image is appeared before him.
+By comparing the both the puzzle pieces, he can solve the puzzle with more efficiently.
+And the user is selecting the third puzzle piece and he is trying to arrange the puzzle
+pieces and he successfully arranged it.
+Now the third jigsaw puzzle is placed successfully such that our project is also having a feature
+as real and virtual interaction.
+The user is provided with the real images as well.
+You can see that once the real image is shown, the virtual puzzle pieces disappear and the
+real starts to interact with the virtual pieces in solving the puzzle.
+As you can see, we can have various change of permutations and combination by using the
+real pieces as well.
+Now that we have just used one piece and rest of the five as virtual pieces, we can try
+various range of activities while playing this game by considering two or more real pieces
+in four or less virtual pieces.
+And now we have considered just one real piece, the rest of the five or virtual pieces.
+And we are now trying to solve the puzzle.
+And you can compare it with the final image, the solve puzzle.
+It successfully done, the puzzle is now solved.
